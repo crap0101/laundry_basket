@@ -19,7 +19,7 @@ import urllib.parse
 # https://github.com/crap0101/files_stuff
 from files_stuff.paths import move
 
-_EXTS = ('RW2', 'CR2', 'ORF', 'dng', 'NEF')
+_EXTS = ('RW2', 'CR2', 'ORF', 'dng', 'NEF', 'X3F')
 _SFNAME = 'RAW'
 
 def _debug(*a, **k):
